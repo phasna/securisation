@@ -1,3 +1,6 @@
+// Page d'un article : contenu et commentaires.
+// Le contenu HTML de l'article est assaini avec DOMPurify avant d'être affiché (correctif V8).
+// Les commentaires sont affichés comme du texte.
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import DOMPurify from "dompurify";

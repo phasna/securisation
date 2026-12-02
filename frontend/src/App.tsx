@@ -1,5 +1,6 @@
 // Définit les routes de l'application (accueil, article, connexion, inscription, administration).
-// Les routes /admin sont déclarées ici sans garde d'interface : le backend refuse toute action admin à un compte non admin (403).
+// Les pages /admin vérifient le rôle côté interface (redirection vers /login) ; c'est une commodité.
+// La vraie protection est côté backend : toute action admin renvoie 403 à un compte non admin.
 import "react-quill-new/dist/quill.snow.css";
 import { Route, BrowserRouter as Router, Routes } from 'react-router-dom';
 import { ToastContainer } from 'react-toastify';

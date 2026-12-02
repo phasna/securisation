@@ -1,3 +1,6 @@
+// Page d'administration des articles : liste et suppression.
+// Les extraits sont calculés en texte brut (DOMParser + textContent), jamais en HTML.
+// Comme AdminUsers, la garde de rôle côté interface est doublée par la garde du backend.
 import React, { useEffect, useRef, useState } from "react";
 import ReactQuill from "react-quill-new";
 import { useNavigate } from "react-router-dom";

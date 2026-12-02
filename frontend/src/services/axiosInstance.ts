@@ -1,3 +1,6 @@
+// Instance Axios partagée par toute l'application.
+// L'URL de base doit correspondre à l'adresse du backend. Le backend n'accepte les requêtes
+// que depuis FRONTEND_ORIGIN (http://localhost:4000) : c'est la politique CORS.
 import axios from "axios";
 
 // Crée une instance d'axios avec une configuration par défaut

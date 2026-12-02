@@ -1,3 +1,6 @@
+// Page d'accueil : liste des derniers articles et recherche par titre.
+// Les extraits sont calculés à partir du texte brut (DOMParser + textContent), jamais en HTML.
+// La recherche envoie le texte saisi au backend, qui utilise une requête paramétrée (correctif V1).
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import axiosInstance from "../services/axiosInstance";
@@ -19,6 +22,7 @@ const HomePage = () => {
       });
   }, []);
 
+  // Recherche : envoie le texte du champ au backend ; la réponse remplace la liste affichée.
   const handleSearch = (e: any) => {
     e.preventDefault();
     axiosInstance

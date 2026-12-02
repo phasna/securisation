@@ -1,3 +1,7 @@
+// Contexte global de l'utilisateur connecté (identifiant, nom, rôle).
+// Les informations sont relues depuis localStorage au chargement de la page.
+// Le jeton est stocké à part, sous la clé « authToken ». Il est lisible par tout script de la page :
+// c'est le risque résiduel V11, à remplacer par un cookie HttpOnly dans une version plus robuste.
 import React, { createContext, ReactNode, useContext, useState } from "react";
 import { toast } from "react-toastify";
 

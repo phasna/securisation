@@ -1,3 +1,6 @@
+// Page d'administration des utilisateurs (liste, changement de rôle, suppression).
+// La redirection vers /login si le rôle n'est pas « admin » est un confort d'interface.
+// Chaque action (GET, PUT, DELETE sur /users) est de toute façon vérifiée par le backend.
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
