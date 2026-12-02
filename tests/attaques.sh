@@ -39,8 +39,8 @@ echo "T6 Jeton admin forgé avec la clé connue, puis suppression d'un article:"
 TOKEN=$(forge_admin_token)
 j -X DELETE $B/articles/2 -H "Authorization: Bearer $TOKEN"
 
-echo "T7 Brute force : 6 tentatives de connexion (attendu sur la version sécurisée : 401 x5 puis 429) :"
-for i in 1 2 3 4 5 6; do curl -s -o /dev/null -w "%{http_code} " -X POST $B/auth/login -H 'Content-Type: application/json' -d '{"email":"admin@example.com","password":"mauvais"}'; done; echo
-
 echo "T8 Suppression de commentaire sans authentification (commentaire id 1):"
 j -X DELETE $B/comments/1
+echo "T7 Brute force : 6 tentatives de connexion (en dernier : T5 consomme aussi le quota ; attendu après T5 : 401 x4 puis 429 x2) :"
+for i in 1 2 3 4 5 6; do curl -s -o /dev/null -w "%{http_code} " -X POST $B/auth/login -H 'Content-Type: application/json' -d '{"email":"admin@example.com","password":"mauvais"}'; done; echo
+
