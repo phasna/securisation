@@ -1,3 +1,5 @@
+// Barre de navigation. Affiche le menu d'administration uniquement si le rôle de l'utilisateur est « admin ».
+// Cet affichage est une commodité d'interface : la protection des routes est assurée par le backend.
 import { Link } from "react-router-dom";
 import { useUser } from "../context/UserContext";
 

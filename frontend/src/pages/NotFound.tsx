@@ -1,3 +1,4 @@
+// Page affichée pour les routes inconnues (404 côté interface).
 
 const NotFoundPage = () => {
   return (

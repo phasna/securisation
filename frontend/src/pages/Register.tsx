@@ -1,3 +1,5 @@
+// Formulaire d'inscription. Le mot de passe est envoyé au backend, qui le hache avec bcrypt avant de le stocker.
+// Le rôle n'est jamais envoyé depuis le formulaire : tout nouveau compte est créé avec le rôle « user ».
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";

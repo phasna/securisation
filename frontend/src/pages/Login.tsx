@@ -1,3 +1,6 @@
+// Formulaire de connexion. Envoie email et mot de passe à POST /api/auth/login (HTTPS en production).
+// En cas d'échec, le message affiché est générique : il ne révèle pas si l'email existe (V10 corrigée).
+// Le jeton reçu est stocké dans localStorage via UserContext ; un cookie HttpOnly serait préférable (voir V11).
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";

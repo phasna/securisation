@@ -1,3 +1,4 @@
+// Pied de page statique. Ne traite aucune donnée utilisateur.
 
 const Footer = () => {
   return (
