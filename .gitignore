@@ -1,0 +1,3 @@
+
+# Secrets locaux (ne jamais versionner)
+backend/.env
